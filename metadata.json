@@ -1,0 +1,6 @@
+{
+  "name": "Digital Orbit India",
+  "description": "A high-fidelity 3D-inspired interactive landing page for Digital Orbit India, a premium digital marketing agency in Kanpur specializing in full-funnel marketing, media generation, social media management, and custom web/app solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
